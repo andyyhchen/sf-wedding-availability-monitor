@@ -1,0 +1,14 @@
+
+> sf-clerk-date-monitor@1.0.0 start
+> npx tsx src/index.ts
+
+[main] Cron (Pacific): 5 9 * * * (America/Los_Angeles)
+[main] Monitoring 2026-06-22 (6/22/2026)
+[main] Scheduler running (no run on startup — next slot per cron). Press Ctrl+C to stop.
+
+> sf-clerk-date-monitor@1.0.0 start
+> npx tsx src/index.ts
+
+[main] Cron (Pacific): 5 9 * * * (America/Los_Angeles)
+[main] Monitoring 2026-06-26 (6/26/2026)
+[main] Scheduler running (no run on startup — next slot per cron). Press Ctrl+C to stop.
